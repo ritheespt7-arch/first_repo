@@ -1,0 +1,12 @@
+{
+  "name": "apexprint-digital-centre",
+  "version": "1.0.0",
+  "description": "Website and Node.js backend for ApexPrint Xerox, Printing & Digital Service Centre",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
